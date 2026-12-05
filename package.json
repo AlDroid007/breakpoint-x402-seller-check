@@ -1,0 +1,21 @@
+{
+  "name": "breakpoint-x402-seller-check",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "@x402/core": "2.33.0",
+    "@x402/evm": "2.33.0",
+    "@x402/hono": "2.33.0",
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "wrangler": "4.171.0"
+  }
+}

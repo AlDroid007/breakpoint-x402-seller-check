@@ -1,0 +1,17 @@
+name = "breakpoint-x402-seller-check"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "../out"
+binding = "ASSETS"
+run_worker_first = true
+
+# БОЕВОЙ: Base mainnet + фасилитатор Coinbase (ключи - секреты Cloudflare CDP_API_KEY_ID / CDP_API_KEY_SECRET)
+# Для теста на ненастоящих деньгах: NETWORK="eip155:84532", FACILITATOR_URL="https://x402.org/facilitator"
+[vars]
+NETWORK = "eip155:8453"
+PRICE = "$0.01"
+FACILITATOR_URL = "cdp"
+PAY_TO = "0x84E3a50A1F5C92989626660A03abf848a9cecbD9"
